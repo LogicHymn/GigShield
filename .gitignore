@@ -7,24 +7,23 @@ Thumbs.db
 # -------------------------
 # Logs
 # -------------------------
-logs
+logs/
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
 # -------------------------
-# Node.js
+# Node.js (if used later)
 # -------------------------
 node_modules/
 dist/
-build/
 .env
 .env.local
 .env.*.local
 
 # -------------------------
-# Python
+# Python (if used later)
 # -------------------------
 __pycache__/
 *.pyc
@@ -33,22 +32,17 @@ __pycache__/
 *.sqlite3
 *.db
 venv/
-.env/
 
 # -------------------------
 # IDE / Editor
 # -------------------------
 .vscode/
 .idea/
+*.iml
+*.ipr
+*.iws
 *.swp
 *.swo
-
-# -------------------------
-# Package Managers
-# -------------------------
-package-lock.json
-yarn.lock
-pnpm-lock.yaml
 
 # -------------------------
 # Temporary Files
@@ -56,6 +50,8 @@ pnpm-lock.yaml
 tmp/
 temp/
 .cache/
+*.bak
+*.backup
 
 # -------------------------
 # Coverage / Testing
@@ -64,7 +60,7 @@ coverage/
 .nyc_output/
 
 # -------------------------
-# Build Artifacts
+# Build Artifacts (General)
 # -------------------------
 *.out
 *.class
@@ -82,8 +78,42 @@ coverage/
 *.crt
 *.p12
 
-# -------------------------
-# Misc
-# -------------------------
-*.bak
-*.backup
+# =====================================================
+# 🚀 FLUTTER / DART (MAIN PART FOR YOUR PROJECT)
+# =====================================================
+
+# Dart tool
+.dart_tool/
+
+# Flutter plugin files
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Pub
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+
+# Coverage
+coverage/
+
+# Metadata
+.metadata
+
+# Android / iOS build
+android/app/debug
+android/app/profile
+android/app/release
+
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/.last_build_id
+
+# Docs
+**/doc/api/
+
+# Symbol files
+app.*.symbols
+app.*.map.json
